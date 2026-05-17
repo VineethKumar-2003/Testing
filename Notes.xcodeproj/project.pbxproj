@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		C8A059002F63EAC4009D4AAD /* Testing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Testing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8A059002F63EAC4009D4AAD /* Notes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Notes.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		C8A059022F63EAC4009D4AAD /* Testing */ = {
+		C8A059022F63EAC4009D4AAD /* Notes */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Testing;
+			path = Notes;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		C8A058F72F63EAC4009D4AAD = {
 			isa = PBXGroup;
 			children = (
-				C8A059022F63EAC4009D4AAD /* Testing */,
+				C8A059022F63EAC4009D4AAD /* Notes */,
 				C8A059012F63EAC4009D4AAD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		C8A059012F63EAC4009D4AAD /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C8A059002F63EAC4009D4AAD /* Testing.app */,
+				C8A059002F63EAC4009D4AAD /* Notes.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C8A058FF2F63EAC4009D4AAD /* Testing */ = {
+		C8A058FF2F63EAC4009D4AAD /* Notes */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C8A0590B2F63EAC5009D4AAD /* Build configuration list for PBXNativeTarget "Testing" */;
+			buildConfigurationList = C8A0590B2F63EAC5009D4AAD /* Build configuration list for PBXNativeTarget "Notes" */;
 			buildPhases = (
 				C8A058FC2F63EAC4009D4AAD /* Sources */,
 				C8A058FD2F63EAC4009D4AAD /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				C8A059022F63EAC4009D4AAD /* Testing */,
+				C8A059022F63EAC4009D4AAD /* Notes */,
 			);
-			name = Testing;
+			name = Notes;
 			packageProductDependencies = (
 			);
 			productName = Testing;
-			productReference = C8A059002F63EAC4009D4AAD /* Testing.app */;
+			productReference = C8A059002F63EAC4009D4AAD /* Notes.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = C8A058FB2F63EAC4009D4AAD /* Build configuration list for PBXProject "Testing" */;
+			buildConfigurationList = C8A058FB2F63EAC4009D4AAD /* Build configuration list for PBXProject "Notes" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C8A058FF2F63EAC4009D4AAD /* Testing */,
+				C8A058FF2F63EAC4009D4AAD /* Notes */,
 			);
 		};
 /* End PBXProject section */
@@ -313,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C8A058FB2F63EAC4009D4AAD /* Build configuration list for PBXProject "Testing" */ = {
+		C8A058FB2F63EAC4009D4AAD /* Build configuration list for PBXProject "Notes" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C8A059092F63EAC5009D4AAD /* Debug */,
@@ -322,7 +322,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C8A0590B2F63EAC5009D4AAD /* Build configuration list for PBXNativeTarget "Testing" */ = {
+		C8A0590B2F63EAC5009D4AAD /* Build configuration list for PBXNativeTarget "Notes" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C8A0590C2F63EAC5009D4AAD /* Debug */,
